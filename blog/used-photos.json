@@ -117,5 +117,26 @@
     "photographer": "Adam Chang",
     "url": "https://unsplash.com/photos/kVKz9qnJC-k",
     "used_at": "2026-11-30"
+  },
+  {
+    "id": "tEjBzUns8SQ",
+    "slug": "cold-weather-fishing-gear",
+    "photographer": "Knut Troim",
+    "url": "https://unsplash.com/photos/white-sailboat-in-body-of-water-during-sunset-tEjBzUns8SQ",
+    "used_at": "2026-12-01"
+  },
+  {
+    "id": "r-BVJL7Bz3E",
+    "slug": "cold-weather-fishing-gear",
+    "photographer": "Richard R",
+    "url": "https://unsplash.com/photos/a-man-holding-a-fish-while-sitting-on-a-boat-r-BVJL7Bz3E",
+    "used_at": "2026-12-01"
+  },
+  {
+    "id": "_XuBRmcExsE",
+    "slug": "cold-weather-fishing-gear",
+    "photographer": "Alex Rashin",
+    "url": "https://unsplash.com/photos/man-ice-fishing-on-a-frozen-lake-_XuBRmcExsE",
+    "used_at": "2026-12-01"
   }
 ]
