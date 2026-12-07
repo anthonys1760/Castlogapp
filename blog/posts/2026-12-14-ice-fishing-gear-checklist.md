@@ -7,6 +7,7 @@ keywords:
   - ice fishing gear checklist
   - ice fishing gear list
   - ice fishing essentials
+  - castlog crew
 word_count: 1795
 hero_image: /Images/blog/ice-fishing-gear-checklist.jpg
 hero_image_alt: Aerial view of a frozen lake surface with snow, cracked ice, and circular ice-fishing holes, with no people, signs, or labeled landmarks in the frame.
@@ -79,6 +80,12 @@ The honest way to know which lure earned the box is to write the catch down. Cas
 <figure class="inline-image"><img src="/Images/blog/ice-fishing-gear-checklist-tackle-box.png" alt="CastLog Tackle Box screen listing lures with categories and catch counts, including crankbaits and spinnerbaits, with a yellow add button and a delete-all control at the bottom." loading="lazy"><figcaption>CastLog Tackle Box: real lures in my inventory, some with catch counts. This is not an ice-only tray. The point on hard water is the same — keep what produced, cut what never did. The app does not judge ice.</figcaption></figure>
 
 CastLog cannot tell you the ice is safe. A catch count is not a thickness. Next February I want a shorter sled because the log told me which spoon worked.
+
+## Share the day's log with your Crew
+
+Ice trips are better with a buddy in the next hole, and so is comparing notes after. CastLog Crew is a small friends list for the people you already fish with. You send someone you know a single use invite link, they confirm, and you're in each other's Crew. Every catch stays private unless you choose otherwise. On a catch you want to share, turn on Share with friends, and your Crew sees the species, the size, and the date. Your location, notes, and photos stay private, so a good hole stays yours.
+
+Crew is available to everyone in the latest version of CastLog. Download CastLog from [castlogapp.com](https://castlogapp.com/).
 
 ---
 
