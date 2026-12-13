@@ -647,6 +647,163 @@ html[data-state] #features .shot{transition:none}
   html:not([data-state]) #features .c-confirm{display:inline!important}
 }
 
+/* ═══ APPLE WATCH SERIES 11 FRAME ═══ */
+.watch-stage{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  position:relative;
+  width:100%;
+  max-width:100%;
+  min-width:0;
+  padding:36px 28px 8px;
+}
+.watch-stage::before{
+  content:"";
+  position:absolute;
+  width:320px;height:320px;
+  max-width:100%;
+  border-radius:50%;
+  background:radial-gradient(circle,rgba(244,176,0,.16) 0%,rgba(106,171,86,.07) 42%,transparent 70%);
+  pointer-events:none;
+  z-index:0;
+}
+.watch{
+  position:relative;
+  width:252px;
+  flex-shrink:0;
+  z-index:1;
+  background:linear-gradient(160deg,
+    #3d3d3d 0%, #2a2a2a 18%,
+    #161616 38%, #242424 58%,
+    #101010 82%, #1c1c1c 100%);
+  border-radius:62px;
+  padding:13px;
+  box-shadow:
+    0 0 0 0.5px rgba(255,255,255,0.2),
+    inset 0 0 0 0.5px rgba(255,255,255,0.1),
+    0 0 0 1px rgba(0,0,0,0.92),
+    0 0 48px rgba(244,176,0,.14),
+    0 36px 80px rgba(0,0,0,.7);
+}
+.watch::before{
+  content:"";
+  position:absolute;
+  top:2px;left:18%;right:18%;
+  height:1px;
+  background:linear-gradient(90deg,transparent,rgba(255,255,255,.5) 35%,rgba(255,255,255,.5) 65%,transparent);
+  z-index:2;
+  pointer-events:none;
+  border-radius:50%;
+}
+.watch-crown{
+  position:absolute;
+  right:-12px;
+  top:78px;
+  width:12px;
+  height:38px;
+  background:linear-gradient(90deg,#2a2a2a 0%,#5a5a5a 38%,#3a3a3a 70%,#1a1a1a 100%);
+  border-radius:0 5px 5px 0;
+  box-shadow:2px 0 4px rgba(0,0,0,.55), inset 0 1px 0 rgba(255,255,255,.18);
+  z-index:3;
+}
+.watch-crown::after{
+  content:"";
+  position:absolute;
+  right:2px;top:5px;bottom:5px;
+  width:4px;
+  border-radius:2px;
+  background:repeating-linear-gradient(
+    to bottom,
+    rgba(255,255,255,.22) 0 1px,
+    rgba(0,0,0,.35) 1px 3px
+  );
+}
+.watch-side-btn{
+  position:absolute;
+  right:-8px;
+  top:132px;
+  width:7px;
+  height:52px;
+  background:linear-gradient(90deg,#222 0%,#3f3f3f 45%,#262626 100%);
+  border-radius:0 3px 3px 0;
+  box-shadow:1px 0 3px rgba(0,0,0,.5), inset 0 1px 0 rgba(255,255,255,.1);
+  z-index:3;
+}
+.watch-lug{
+  position:absolute;
+  left:18%;
+  right:18%;
+  height:18px;
+  background:linear-gradient(180deg,#2c2c2c,#141414);
+  z-index:0;
+  pointer-events:none;
+}
+.watch-lug-top{
+  top:-10px;
+  border-radius:8px 8px 2px 2px;
+  box-shadow:0 -8px 16px rgba(0,0,0,.35);
+}
+.watch-lug-top::after{
+  content:"";
+  position:absolute;
+  left:10%;right:10%;
+  top:-14px;
+  height:18px;
+  background:linear-gradient(180deg,#1a1a1a,#0c0c0c);
+  border-radius:6px 6px 0 0;
+  opacity:.9;
+}
+.watch-lug-bottom{
+  bottom:-10px;
+  border-radius:2px 2px 8px 8px;
+  box-shadow:0 8px 16px rgba(0,0,0,.35);
+}
+.watch-lug-bottom::after{
+  content:"";
+  position:absolute;
+  left:10%;right:10%;
+  bottom:-14px;
+  height:18px;
+  background:linear-gradient(180deg,#0c0c0c,#1a1a1a);
+  border-radius:0 0 6px 6px;
+  opacity:.9;
+}
+.watch-screen{
+  position:relative;
+  aspect-ratio:416 / 496;
+  overflow:hidden;
+  border-radius:48px;
+  background:#000;
+  box-shadow:inset 0 0 0 0.5px rgba(255,255,255,.06);
+}
+.watch-screen > picture{
+  display:block;
+  width:100%;
+  height:100%;
+}
+.watch-screen img,
+.watch-screen video{
+  width:100%;
+  height:100%;
+  max-width:none;
+  object-fit:cover;
+  object-position:center;
+  display:block;
+}
+.watch-caption{
+  margin-top:22px;
+  font-family:"DM Mono",monospace;
+  font-size:12px;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:var(--text-dim);
+  text-align:center;
+  z-index:1;
+}
+#apple-watch{background:var(--bg2);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+
 /* SPOTS TRIO */
 .spots-trio{position:relative;height:520px;width:100%}
 .trio-phone{position:absolute;transition:transform .3s ease}
@@ -750,6 +907,12 @@ footer a{color:var(--text-muted);text-decoration:none;display:inline-flex;align-
   .feat-phone-wrap .iphone{width:300px}
   .feat-phone-wrap .iphone-screen{height:600px}
   #features .feat-text{order:-1}
+  #apple-watch .feat-text{order:-1}
+  #apple-watch{padding-left:16px;padding-right:16px}
+  .watch{width:220px;border-radius:54px;padding:11px}
+  .watch-screen{border-radius:42px}
+  .watch-crown{right:-11px;top:68px;height:34px}
+  .watch-side-btn{top:116px;height:46px}
   #features .voice-demo .iphone{width:290px}
   #features .voice-demo .iphone-screen{height:586px}
   .status-bar{height:46px;padding-top:20px}
@@ -1099,6 +1262,39 @@ footer a:focus-visible{
   </div>
 </section>
 
+<!-- FEATURE: APPLE WATCH -->
+<section class="feat-row-rev" id="apple-watch" aria-labelledby="watch-heading">
+  <div class="feat-phone-wrap fade">
+    <div class="watch-stage">
+      <div class="watch" role="img" aria-labelledby="watch-demo-label">
+        <div class="watch-lug watch-lug-top" aria-hidden="true"></div>
+        <div class="watch-lug watch-lug-bottom" aria-hidden="true"></div>
+        <div class="watch-crown" aria-hidden="true"></div>
+        <div class="watch-side-btn" aria-hidden="true"></div>
+        <div class="watch-screen">
+          <picture>
+            <source srcset="Images/watch-catch-log.webp" type="image/webp">
+            <img src="Images/watch-catch-log.png" alt="CastLog on Apple Watch: gold Mark catch button for time and spot, gray Say catch button for species and weight, and a green Logged confirmation" width="416" height="496" loading="lazy" decoding="async">
+          </picture>
+        </div>
+      </div>
+      <p class="watch-caption">Mark catch · Say catch</p>
+    </div>
+  </div>
+  <div class="feat-text">
+    <div class="sec-label amber fade d1">NOW ON APPLE WATCH</div>
+    <h2 class="sec-title fade d2" id="watch-heading">Log the catch from your wrist.<br><em style="color:var(--amber);font-style:italic">Keep the phone dry.</em></h2>
+    <p class="feat-desc fade d2">Wet hands, flopping fish, no signal. Leave the phone in your pocket or dry bag and log the catch on Apple Watch before you even unclip the net.</p>
+    <ul class="bullet-list fade d3">
+      <li><div class="bicon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5S5 13 5 15a7 7 0 0 0 7 7z"/></svg></div><div class="btext"><strong>Keep your phone dry.</strong>Pocket, dry bag, or the truck. You don't unlock a wet glass screen to save the catch.</div></li>
+      <li><div class="bicon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div><div class="btext"><strong>Mark catch — one wet-hand tap.</strong>Locks the exact time and GPS spot in a second. Species can wait.</div></li>
+      <li><div class="bicon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg></div><div class="btext"><strong>Say catch — species and weight.</strong>Speak it hands-free from your wrist. No typing, no extra taps.</div></li>
+      <li><div class="bicon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div><div class="btext"><strong>Syncs straight to iPhone.</strong>Catches land in CastLog on your iPhone. Offline-ready and private-first.</div></li>
+    </ul>
+    <p class="visually-hidden" id="watch-demo-label">CastLog on Apple Watch. The screen shows a gold Mark catch button labeled Time and spot, a gray Say catch button labeled Species and weight, and a green check that reads Logged with the catch time.</p>
+  </div>
+</section>
+
 <!-- FEATURE 2: JOURNAL -->
 <div class="feat-row-rev">
   <div class="feat-phone-wrap fade">
@@ -1309,7 +1505,7 @@ footer a:focus-visible{
     <div class="perk"><div class="perk-check"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></div><span>Works fully offline</span></div>
     <div class="perk"><div class="perk-check"><svg viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg></div><span>Your data — exportable, always free</span></div>
   </div>
-  <div class="roadmap-teaser fade d4"><span class="roadmap-badge">On the roadmap</span> Apple Watch support</div>
+  <div class="roadmap-teaser fade d4"><span class="roadmap-badge">Now shipping</span> Apple Watch catch logging</div>
 </section>
 </main>
 
