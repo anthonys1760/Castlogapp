@@ -609,7 +609,8 @@ hr.div{border:none;border-top:1px solid var(--border)}
 #features .voice-demo .iphone{width:360px}
 #features .voice-demo .iphone-screen{height:730px}
 /* Screenshots already include the status bar and Dynamic Island. Keep the home indicator. */
-#features .iphone-screen.real::before{content:none;display:none}
+#features .iphone-screen.real::before,
+#apple-watch .iphone-screen.real::before{content:none;display:none}
 #features .bullet-list{margin-bottom:0}
 .voice-demo-caption{
   margin-top:16px;
@@ -648,27 +649,65 @@ html[data-state] #features .shot{transition:none}
 }
 
 /* ═══ APPLE WATCH SERIES 11 FRAME ═══ */
-.watch-stage{
+.sync-stage{
   display:flex;
   flex-direction:column;
   align-items:center;
-  justify-content:center;
+  justify-content:flex-start;
   position:relative;
   width:100%;
-  max-width:100%;
+  max-width:420px;
   min-width:0;
-  padding:36px 28px 8px;
+  padding:8px 4px 72px 68px;
+  overflow:visible;
 }
-.watch-stage::before{
+.sync-stage::before{
   content:"";
   position:absolute;
-  width:320px;height:320px;
-  max-width:100%;
+  left:8%;
+  bottom:12%;
+  width:280px;height:280px;
+  max-width:90%;
   border-radius:50%;
-  background:radial-gradient(circle,rgba(244,176,0,.16) 0%,rgba(106,171,86,.07) 42%,transparent 70%);
+  background:radial-gradient(circle,rgba(244,176,0,.2) 0%,rgba(106,171,86,.08) 42%,transparent 72%);
   pointer-events:none;
   z-index:0;
 }
+.sync-stage .iphone{
+  width:292px;
+  position:relative;
+  z-index:1;
+}
+.sync-stage .iphone-screen{height:592px}
+.sync-stage .watch{
+  position:absolute;
+  left:0;
+  bottom:12px;
+  width:172px;
+  z-index:4;
+  border-radius:44px;
+  padding:9px;
+  box-shadow:
+    0 0 0 0.5px rgba(255,255,255,0.22),
+    inset 0 0 0 0.5px rgba(255,255,255,0.1),
+    0 0 0 1px rgba(0,0,0,0.92),
+    0 0 40px rgba(244,176,0,.2),
+    0 16px 36px rgba(0,0,0,.92),
+    0 4px 0 rgba(0,0,0,.45);
+}
+.sync-stage .watch-screen{border-radius:34px}
+.sync-stage .watch-crown{right:-10px;top:52px;width:10px;height:26px}
+.sync-stage .watch-side-btn{right:-7px;top:88px;width:6px;height:36px}
+.sync-stage .watch-lug{height:12px}
+.sync-stage .watch-lug-top{top:-7px}
+.sync-stage .watch-lug-top::after{top:-10px;height:13px}
+.sync-stage .watch-lug-bottom{bottom:-7px}
+.sync-stage .watch-lug-bottom::after{bottom:-10px;height:13px}
+#apple-watch .feat-phone-wrap{overflow:visible;max-width:100%;min-width:0}
+#apple-watch .feat-desc,
+#apple-watch .btext{color:#d4d0c2}
+#apple-watch .btext strong{color:var(--text)}
+#apple-watch .bullet-list{margin-bottom:0}
 .watch{
   position:relative;
   width:252px;
@@ -909,10 +948,13 @@ footer a{color:var(--text-muted);text-decoration:none;display:inline-flex;align-
   #features .feat-text{order:-1}
   #apple-watch .feat-text{order:-1}
   #apple-watch{padding-left:16px;padding-right:16px}
-  .watch{width:220px;border-radius:54px;padding:11px}
-  .watch-screen{border-radius:42px}
-  .watch-crown{right:-11px;top:68px;height:34px}
-  .watch-side-btn{top:116px;height:46px}
+  .sync-stage{max-width:100%;padding:4px 0 56px 40px}
+  .sync-stage .iphone{width:228px}
+  .sync-stage .iphone-screen{height:462px}
+  .sync-stage .watch{width:132px;border-radius:36px;padding:7px;bottom:8px}
+  .sync-stage .watch-screen{border-radius:28px}
+  .sync-stage .watch-crown{right:-8px;top:40px;height:20px;width:8px}
+  .sync-stage .watch-side-btn{right:-6px;top:68px;height:28px;width:5px}
   #features .voice-demo .iphone{width:290px}
   #features .voice-demo .iphone-screen{height:586px}
   .status-bar{height:46px;padding-top:20px}
@@ -1262,36 +1304,46 @@ footer a:focus-visible{
   </div>
 </section>
 
-<!-- FEATURE: APPLE WATCH -->
+<!-- FEATURE: APPLE WATCH + IPHONE SYNC -->
 <section class="feat-row-rev" id="apple-watch" aria-labelledby="watch-heading">
   <div class="feat-phone-wrap fade">
-    <div class="watch-stage">
-      <div class="watch" role="img" aria-labelledby="watch-demo-label">
-        <div class="watch-lug watch-lug-top" aria-hidden="true"></div>
-        <div class="watch-lug watch-lug-bottom" aria-hidden="true"></div>
-        <div class="watch-crown" aria-hidden="true"></div>
-        <div class="watch-side-btn" aria-hidden="true"></div>
-        <div class="watch-screen">
+    <div class="sync-stage" role="img" aria-labelledby="watch-demo-label">
+      <div class="iphone">
+        <div class="iphone-btn-silent"></div>
+        <div class="iphone-btn-vol-up"></div>
+        <div class="iphone-btn-vol-down"></div>
+        <div class="iphone-screen real">
           <picture>
-            <source srcset="Images/watch-catch-log.webp" type="image/webp">
-            <img src="Images/watch-catch-log.png" alt="CastLog on Apple Watch: gold Mark catch button for time and spot, gray Say catch button for species and weight, and a green Logged confirmation" width="416" height="496" loading="lazy" decoding="async">
+            <source srcset="Images/iphone-catch-details.webp" type="image/webp">
+            <img src="Images/iphone-catch-details.png" alt="CastLog on iPhone at 10:11. Catch details for a Smallmouth Bass, Micropterus dolomieu, with a Personal Best badge and a photo of the angler holding the fish." width="720" height="1564" loading="lazy" decoding="async">
           </picture>
         </div>
       </div>
-      <p class="watch-caption">Mark catch · Say catch</p>
+      <div class="watch" aria-hidden="true">
+        <div class="watch-lug watch-lug-top"></div>
+        <div class="watch-lug watch-lug-bottom"></div>
+        <div class="watch-crown"></div>
+        <div class="watch-side-btn"></div>
+        <div class="watch-screen">
+          <picture>
+            <source srcset="Images/watch-catch-log.webp" type="image/webp">
+            <img src="Images/watch-catch-log.png" alt="" width="416" height="496" loading="lazy" decoding="async">
+          </picture>
+        </div>
+      </div>
     </div>
   </div>
   <div class="feat-text">
     <div class="sec-label amber fade d1">NOW ON APPLE WATCH</div>
-    <h2 class="sec-title fade d2" id="watch-heading">Log the catch from your wrist.<br><em style="color:var(--amber);font-style:italic">Keep the phone dry.</em></h2>
-    <p class="feat-desc fade d2">Wet hands, flopping fish, no signal. Leave the phone in your pocket or dry bag and log the catch on Apple Watch before you even unclip the net.</p>
+    <h2 class="sec-title fade d2" id="watch-heading">Log it from the Watch.<br><em style="color:var(--amber);font-style:italic">It lands on iPhone.</em></h2>
+    <p class="feat-desc fade d2">Wet hands, flopping fish, no signal. Tap Mark catch on your wrist — the same 10:11 Smallmouth Bass is in CastLog on iPhone before you unclip the net.</p>
     <ul class="bullet-list fade d3">
       <li><div class="bicon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22a7 7 0 0 0 7-7c0-2-1-3.9-3-5.5s-3.5-4-4-6.5c-.5 2.5-2 4.9-4 6.5S5 13 5 15a7 7 0 0 0 7 7z"/></svg></div><div class="btext"><strong>Keep your phone dry.</strong>Pocket, dry bag, or the truck. You don't unlock a wet glass screen to save the catch.</div></li>
       <li><div class="bicon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg></div><div class="btext"><strong>Mark catch — one wet-hand tap.</strong>Locks the exact time and GPS spot in a second. Species can wait.</div></li>
       <li><div class="bicon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2a3 3 0 0 0-3 3v7a3 3 0 0 0 6 0V5a3 3 0 0 0-3-3Z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" x2="12" y1="19" y2="22"/></svg></div><div class="btext"><strong>Say catch — species and weight.</strong>Speak it hands-free from your wrist. No typing, no extra taps.</div></li>
-      <li><div class="bicon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div><div class="btext"><strong>Syncs straight to iPhone.</strong>Catches land in CastLog on your iPhone. Offline-ready and private-first.</div></li>
+      <li><div class="bicon"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect width="18" height="11" x="3" y="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></div><div class="btext"><strong>Live on iPhone. Same second.</strong>The catch lands in CastLog on iPhone at 10:11 — species, time, and personal best. Offline-ready and private-first.</div></li>
     </ul>
-    <p class="visually-hidden" id="watch-demo-label">CastLog on Apple Watch. The screen shows a gold Mark catch button labeled Time and spot, a gray Say catch button labeled Species and weight, and a green check that reads Logged with the catch time.</p>
+    <p class="visually-hidden" id="watch-demo-label">CastLog on Apple Watch and iPhone at 10:11. The Watch shows a gold Mark catch button for time and spot, a gray Say catch button for species and weight, and a green Logged 10:11 AM confirmation. The iPhone Catch details screen shows a Smallmouth Bass, Micropterus dolomieu, with a Personal Best badge and the angler holding the fish.</p>
   </div>
 </section>
 
