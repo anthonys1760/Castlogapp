@@ -7,14 +7,14 @@ keywords:
   - share fishing catches with friends
   - private fishing app
   - fishing log app with friends
-word_count: 1243
+word_count: 1233
 hero_image: /Images/blog/castlog-crew-share-catches-with-fishing-friends.jpg
 hero_image_alt: Two ice anglers sitting on tackle boxes beside a yellow shelter on a frozen lake at dusk, with headlamps on and no signs or labeled landmarks in the frame.
 hero_image_credit: Photo by Tima Miroshnichenko on Pexels
 hero_image_credit_url: https://www.pexels.com/photo/men-sitting-on-frozen-lake-fishing-6831121/
 ---
 
-I land a 19-inch largemouth on the last cast, and the first person I want to tell is the guy I fish with, not a map of strangers. For years that meant a text with a photo that still had a shoreline tree in it, or a fishing app that treated every catch like a post. I built CastLog as a private journal. Then I posted it in r/MichiganFishing, and readers asked for a way to share with the people they already fish with. Crew is that list. You pick who is on it. Every catch stays private unless you turn sharing on. This post is how it works, and how I use it.
+When I land a good fish, the first person I want to tell is the guy I fish with, not a map of strangers. For years that meant a text with a photo that still had a shoreline tree in it, or a fishing app that treated every catch like a post. I built CastLog as a private journal. Then I posted it in r/MichiganFishing, and readers asked for a way to share with the people they already fish with. Crew is that list. You pick who is on it. Every catch stays private unless you turn sharing on. This post is how it works, and how I use it.
 
 ## Fishing friends already compare notes
 
@@ -56,7 +56,7 @@ On a shared catch, Crew sees three things:
 
 They do not see location. They do not see notes. They do not see photos. The line on the screen is the rule: Crew sees species, size, and the date. Location, notes, and photos stay private.
 
-<figure class="inline-image"><img src="/Images/blog/castlog-crew-share-with-friends.png" alt="CastLog Catch details screen for a largemouth bass marked personal best, with the Sharing with Crew section and the Share with friends toggle off. Helper text reads: Crew sees species, size, and the date. Location, notes, and photos stay private." loading="lazy"><figcaption>Catch details: under Sharing with Crew, turn on Share with friends when you want Crew to see species, size, and the date. Location, notes, and photos stay private. This is a real catch of mine, not a mockup.</figcaption></figure>
+<figure class="inline-image"><img src="/Images/blog/castlog-crew-share-with-friends.png" alt="CastLog Catch details screen for a largemouth bass marked personal best, with the Sharing with Crew section and the Share with friends toggle off. Helper text reads: Crew sees species, size, and the date. Location, notes, and photos stay private." loading="lazy"><figcaption>Catch details: under Sharing with Crew, turn on Share with friends when you want Crew to see species, size, and the date. Location, notes, and photos stay private. A real CastLog screen, not a mockup.</figcaption></figure>
 
 Every catch starts private. Sharing is per catch, not a blanket "post my whole journal." If you share one personal best and keep the rest, that is how it is supposed to work.
 
@@ -66,7 +66,7 @@ The photo stays yours even when the fish is a personal best. I still take the pi
 
 ## Ice buddies, a tournament team, and a kid on the next hole
 
-The uses that made sense the first week:
+A few ways to use it:
 
 **Ice buddies.** Michigan DNR's ice page is blunt: [never fish alone](https://www.michigan.gov/dnr/things-to-do/winter/ice-fish). I already want a partner on the ice. Crew is how we compare what came through the hole without walking over and shouting a depth. For first ice itself, start with [ice thickness](/blog/first-ice-michigan-ice-thickness/). Crew is not a safety tool. It is the notes after you have already checked the ice.
 
