@@ -117,5 +117,26 @@
     "photographer": "Adam Chang",
     "url": "https://unsplash.com/photos/kVKz9qnJC-k",
     "used_at": "2026-11-30"
+  },
+  {
+    "id": "_XuBRmcExsE",
+    "slug": "tip-up-fishing-basics",
+    "photographer": "Alex Rashin",
+    "url": "https://unsplash.com/photos/man-ice-fishing-on-a-frozen-lake-_XuBRmcExsE",
+    "used_at": "2026-12-08"
+  },
+  {
+    "id": "aqilWQ6Rp-Y",
+    "slug": "tip-up-fishing-basics",
+    "photographer": "Carlos \"Grury\" Santos",
+    "url": "https://unsplash.com/photos/person-sitting-on-stool-on-ice-field-near-manual-auger-aqilWQ6Rp-Y",
+    "used_at": "2026-12-08"
+  },
+  {
+    "id": "Gog_l5k-pyQ",
+    "slug": "tip-up-fishing-basics",
+    "photographer": "Mike Cox",
+    "url": "https://unsplash.com/photos/person-in-red-and-white-dress-walking-on-snow-covered-field-during-daytime-Gog_l5k-pyQ",
+    "used_at": "2026-12-08"
   }
 ]
