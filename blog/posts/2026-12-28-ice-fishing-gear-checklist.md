@@ -1,14 +1,14 @@
 ---
 title: "Ice-Fishing Gear Checklist You'll Still Use in February"
 description: "An ice fishing gear checklist I still use in February: safety kit first, then holes, sonar, rods, and a cut list. CastLog cannot tell you ice is safe."
-date: 2026-12-14
+date: 2026-12-28
 slug: ice-fishing-gear-checklist
 keywords:
   - ice fishing gear checklist
   - ice fishing gear list
   - ice fishing essentials
   - castlog crew
-word_count: 1795
+word_count: 2060
 hero_image: /Images/blog/ice-fishing-gear-checklist.jpg
 hero_image_alt: Aerial view of a frozen lake surface with snow, cracked ice, and circular ice-fishing holes, with no people, signs, or labeled landmarks in the frame.
 hero_image_credit: Photo by Aaron Burden on Unsplash
@@ -83,9 +83,7 @@ CastLog cannot tell you the ice is safe. A catch count is not a thickness. Next 
 
 ## Share the day's log with your Crew
 
-Ice trips are better with a buddy in the next hole, and so is comparing notes after. CastLog Crew is a small friends list for the people you already fish with. You send someone you know a single use invite link, they confirm, and you're in each other's Crew. Every catch stays private unless you choose otherwise. On a catch you want to share, turn on Share with friends, and your Crew sees the species, the size, and the date. Your location, notes, and photos stay private, so a good hole stays yours.
-
-Crew is available to everyone in the latest version of CastLog. Download CastLog from [castlogapp.com](https://castlogapp.com/).
+Ice trips are better with a buddy in the next hole. To compare notes without handing over a waypoint, [share the day's log with Crew](/blog/castlog-crew-share-catches-with-fishing-friends/) — invite-only, species, size, and date on the catches you choose. Location, notes, and photos stay private.
 
 ---
 
