@@ -32,7 +32,7 @@ Spot burning is not always someone lifting a GPS pin off a map. It is a photo wi
 
 CastLog has no public feed and no public pins. Location stays on the catch. Notes stay on the catch. Photos stay on the catch. Crew never sees those, even when you share.
 
-That is the whole point of the toggle. You can tell your buddy you caught a largemouth, what it measured, and that it was today. You cannot accidentally hand them the waypoint.
+That is the whole point of the toggle. You can tell your buddy you caught a smallmouth, what it measured, and that it was today. You cannot accidentally hand them the waypoint.
 
 If you fish places with no bars, the journal still has to work [offline](/blog/best-offline-fishing-app/). Crew does not change that. You log the fish. You decide later, on Catch details, whether this one is for friends.
 
@@ -56,7 +56,7 @@ On a shared catch, Crew sees three things:
 
 They do not see location. They do not see notes. They do not see photos. The line on the screen is the rule: Crew sees species, size, and the date. Location, notes, and photos stay private.
 
-<figure class="inline-image"><img src="/Images/blog/castlog-crew-share-with-friends.png" alt="CastLog Catch details screen for a largemouth bass marked personal best, with the Sharing with Crew section and the Share with friends toggle off. Helper text reads: Crew sees species, size, and the date. Location, notes, and photos stay private." loading="lazy"><figcaption>Catch details: under Sharing with Crew, turn on Share with friends when you want Crew to see species, size, and the date. Location, notes, and photos stay private. A real CastLog screen, not a mockup.</figcaption></figure>
+<figure class="inline-image"><img src="/Images/blog/castlog-crew-share-with-friends.png" alt="CastLog Catch details screen for a smallmouth bass marked personal best, with the Sharing with Crew section and the Share with friends toggle off. Helper text reads: Crew sees species, size, and the date. Location, notes, and photos stay private." loading="lazy"><figcaption>Catch details: under Sharing with Crew, turn on Share with friends when you want Crew to see species, size, and the date. Location, notes, and photos stay private. A real CastLog screen, not a mockup.</figcaption></figure>
 
 Every catch starts private. Sharing is per catch, not a blanket "post my whole journal." If you share one personal best and keep the rest, that is how it is supposed to work.
 
