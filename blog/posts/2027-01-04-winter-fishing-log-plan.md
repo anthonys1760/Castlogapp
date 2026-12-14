@@ -1,7 +1,7 @@
 ---
 title: "Winter Homework: Plan Next Year With a Fishing Journal App"
 description: "Review this year's fishing journal app in early winter: species, dates, water temp, weather, lures, depth, and time. Spot the gaps and plan next season."
-date: 2026-12-21
+date: 2027-01-04
 slug: winter-fishing-log-plan
 keywords:
   - fishing journal app
