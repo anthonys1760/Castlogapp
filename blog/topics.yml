@@ -334,3 +334,16 @@ topics:
       spots can be mentioned once, as a reason to keep the pins to yourself.
       Do not turn this into a Bite Score article."
     used: false
+
+  - slug: castlog-crew-share-catches-with-fishing-friends
+    title: "Share Fishing Catches With Friends, Keep Spots Yours"
+    keywords:
+      - share fishing catches with friends
+      - private fishing app
+      - fishing log app with friends
+    angle: "Monday 2026-12-14. CastLog Crew: invite-only friends list. Single-use
+      invite link, then Share with friends on Catch details. Crew sees species,
+      size, and date. Location, notes, and photos stay private. No public feed
+      or pins. Readers asked for friends sharing after the r/MichiganFishing post.
+      Do not invent limits, stats, or extra screens."
+    used: true
