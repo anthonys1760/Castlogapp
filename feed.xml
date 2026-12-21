@@ -6,7 +6,14 @@
     <description>Fast logging, AI patterns, and the apps that get in your way.</description>
     <language>en-us</language>
     <atom:link href="https://castlogapp.com/feed.xml" rel="self" type="application/rss+xml"/>
-    <lastBuildDate>Mon, 14 Dec 2026 16:25:29 GMT</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 13:05:05 GMT</lastBuildDate>
+    <item>
+      <title>Apple Watch Fishing App: Log a Catch From Your Wrist</title>
+      <link>https://castlogapp.com/blog/apple-watch-fishing-app/</link>
+      <guid isPermaLink="true">https://castlogapp.com/blog/apple-watch-fishing-app/</guid>
+      <pubDate>Mon, 21 Dec 2026 09:00:00 GMT</pubDate>
+      <description><![CDATA[Log a catch from Apple Watch in CastLog. Tap Mark catch for time and spot, or Say catch for species and weight. It lands on iPhone.]]></description>
+    </item>
     <item>
       <title>Share Fishing Catches With Friends, Keep Spots Yours</title>
       <link>https://castlogapp.com/blog/castlog-crew-share-catches-with-fishing-friends/</link>
