@@ -14,6 +14,15 @@ hero_image_credit: Photo by Ludvig Hedenborg on Pexels
 hero_image_credit_url: https://www.pexels.com/photo/serene-snowy-landscape-with-ice-fishing-holes-15075352/
 ---
 
+<style>
+.post-body .screen-row{display:flex;flex-wrap:wrap;gap:18px;justify-content:center;align-items:flex-start;margin:36px 0}
+.post-body .screen-row figure,.post-body figure.screen-shot{margin:0;border-radius:22px;overflow:hidden;background:#000;border:1px solid var(--border)}
+.post-body .screen-row figure{flex:0 1 200px;width:200px;max-width:44vw}
+.post-body figure.screen-shot{margin:36px auto;max-width:230px}
+.post-body figure.phone-shot{margin:36px auto;max-width:340px;border-radius:28px;overflow:hidden;background:#000;border:1px solid var(--border)}
+.post-body .screen-row img,.post-body figure.screen-shot img,.post-body figure.phone-shot img{display:block;width:100%;height:auto;aspect-ratio:auto;object-fit:contain;background:#000}
+.post-body .screen-row figcaption,.post-body figure.screen-shot figcaption,.post-body figure.phone-shot figcaption{font-family:"DM Mono",monospace;font-size:12px;line-height:1.45;color:var(--text-muted);padding:8px 12px;letter-spacing:.03em;background:var(--bg2);border-top:1px solid var(--border);text-align:center}
+</style>
 I built CastLog because logging a catch on a phone is a bad job at the worst moment. Wet hands. A fish still in the net. Gloves on ice. Ten seconds before a release. Unlocking glass with a wet thumb is how anglers quit journals after two trips. The Watch app is the same idea, moved to the wrist: you can log a catch from Apple Watch, and it lands in CastLog on iPhone.
 
 I am a Michigan angler, not a Watch reviewer. This post is what the Watch screen actually does, and why I wanted it on the water.
@@ -38,13 +47,21 @@ Open CastLog on Apple Watch and you get two buttons. That is the whole screen.
 
 After a log, the Watch shows a confirmation. The real screen in this post says **Logged 10:11 AM**. That is a timestamp, not a story about a particular fish I am inventing here.
 
-<figure class="inline-image"><img src="/Images/blog/castlog-apple-watch-mark-catch.png" alt="CastLog Apple Watch screen at 10:11 with a gold Mark catch button labeled Time and spot, a gray Say catch button labeled Species and weight, and a green Logged 10:11 AM confirmation." loading="lazy"><figcaption>A real CastLog Watch screen, not a mockup.</figcaption></figure>
+<div class="screen-row">
+<figure><img src="/Images/blog/castlog-apple-watch-mark-catch.png" alt="CastLog Apple Watch screen at 10:11 with a gold Mark catch button labeled Time and spot, a gray Say catch button labeled Species and weight, and a green Logged 10:11 AM confirmation." loading="lazy"><figcaption>1. Mark catch or Say catch, then the Logged confirmation.</figcaption></figure>
+<figure><img src="/Images/blog/castlog-apple-watch-species-picker.png" alt="CastLog Apple Watch Species? screen shown after tapping Mark catch, with Skip, Largemouth Bass, and Smallmouth Bass options." loading="lazy"><figcaption>2. After Mark catch, pick a species or tap Skip.</figcaption></figure>
+<figure><img src="/Images/blog/castlog-apple-watch-will-sync.png" alt="CastLog Apple Watch screen with a clock icon and the status line 11:31 AM will sync, meaning the catch is saved on the Watch and waiting to reach iPhone." loading="lazy"><figcaption>3. Saved on the Watch: 11:31 AM, will sync.</figcaption></figure>
+</div>
+
+After you tap **Mark catch**, the Watch asks **Species?**. Pick the fish, or tap **Skip** and add it later on the phone. Once the catch is saved, the status line shows the time with **will sync** until your iPhone has it. Then it changes to the green check and **Logged**.
 
 I am not going to list complications, a standalone Watch, cellular, battery life, or a watchOS version. The homepage does not. If a Watch feature is not on that page or on this screen, I am not going to pretend it is in the app.
 
 ## It lands on iPhone. Then you fill in the rest.
 
 The Watch is not a second journal. Log it from the Watch. It lands on iPhone.
+
+<figure class="phone-shot"><img src="/Images/blog/castlog-iphone-catch-details-smallmouth.webp" alt="CastLog Catch details on iPhone for a Smallmouth bass, Micropterus dolomieu, with a Personal Best badge on a photo of an angler in a CastLog hat holding the fish on a dock." loading="lazy"><figcaption>On iPhone: Catch details for the Smallmouth bass, ready for a lure, photo, or note.</figcaption></figure>
 
 The CastLog homepage shows that pairing: Watch on the left, iPhone Catch details on the right, same clock. Keep the phone dry — pocket, dry bag, or the truck. You do not unlock a wet glass screen to save the catch. When you do pick the phone up, the catch is already there. Add the lure. Add a photo. Add a note. Leave fields empty if you were in a hurry. Mark catch already saved time and spot. Say catch already saved species and weight if you spoke them.
 
